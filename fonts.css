@@ -1,0 +1,15 @@
+@font-face {
+  font-family: Geist;
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("assets/Geist.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: Pretendard;
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("assets/Pretendard.woff2") format("woff2");
+}

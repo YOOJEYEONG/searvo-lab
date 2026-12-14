@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; font-src 'self'; style-src 'self'; img-src 'self'; script-src 'self'">
+<title>AI 브랜드 언급률 계산기 | SEARVO Lab</title>
+<meta name="description" content="AI 답변에 우리 브랜드가 얼마나 자주 등장하는지 계산하고, 경쟁사와 함께 언급된 답변에서 어느 쪽이 먼저 나왔는지 확인하세요.">
+<link rel="canonical" href="https://yoojeyeong.github.io/searvo-lab/">
+<link rel="icon" href="./assets/searvo.svg">
+<link rel="stylesheet" href="./fonts.css">
+<link rel="stylesheet" href="./lab.css">
+<script defer src="./lab.js"></script>
+</head>
+<body data-mode="name">
+<header><nav>
+<a class="logo" href="./"><img src="./assets/searvo.svg" width="32" height="32" alt="">SEARVO <span>Lab</span></a>
+<a aria-current="page" href="./">브랜드 언급률</a><a href="./citations/">출처 인용률</a>
+</nav></header>
+<main>
+<section class="intro">
+<div class="kicker">SEARVO RESEARCH</div>
+<h1>AI 브랜드 언급률 계산기</h1><p>AI 답변에 우리 브랜드가 얼마나 자주 등장하는지 계산하고, 경쟁사와 함께 언급된 답변에서 어느 쪽이 먼저 나왔는지 확인하세요.</p>
+</section>
+<section class="work">
+<div class="editor">
+<div class="line"><h2>분석할 답변</h2><div><button id="sample">예시 넣기</button><button id="clear">초기화</button></div></div>
+<div class="fields">
+<label>우리 브랜드<input id="brand" maxlength="120" autocomplete="off" spellcheck="false" placeholder="브랜드명 입력"></label>
+<label>경쟁사 <small>선택</small><input id="rival" maxlength="120" autocomplete="off" placeholder="비교할 브랜드명"></label>
+</div>
+<label>AI 답변 원문<textarea id="answers" maxlength="80000" spellcheck="false" autocomplete="off" placeholder="답변 하나를 한 줄에 붙여 넣으세요.&#10;다음 줄에는 다른 답변을 입력하세요."></textarea></label>
+<p class="hint">한 답변 안의 줄바꿈은 공백으로 바꿔 주세요. 빈 줄은 제외합니다.</p>
+<button class="primary" id="calculate">결과 계산하기</button>
+<p class="hint" id="warning" role="alert"></p>
+</div>
+<aside aria-live="polite">
+<div class="line"><h2>브랜드 언급률</h2><span id="status">입력 대기</span></div>
+<div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="53"/><circle id="arc" cx="60" cy="60" r="53" pathLength="100" stroke-dasharray="0 100"/></svg><strong id="rate">–</strong><span id="fraction">전체 답변 기준</span></div>
+<dl>
+<dt>전체 답변</dt><dd id="total">–</dd>
+<dt>브랜드가 나온 답변</dt><dd id="hits">–</dd>
+<dt>경쟁사가 나온 답변</dt><dd id="others">–</dd>
+<dt>동시 언급 중 자사 먼저</dt><dd id="both">–</dd>
+</dl>
+</aside>
+</section>
+<p class="privacy">입력한 내용은 이 브라우저에서만 계산합니다. 답변을 저장하거나 외부 AI에 보내지 않습니다.</p>
+<details hidden id="evidence"><summary>답변별 판정 확인</summary><ol id="rows"></ol></details>
+<section class="guide">
+<h2>AI 브랜드 언급률은 어떻게 계산하나요?</h2>
+<p>브랜드명이 한 번 이상 나온 답변 수를 전체 답변 수로 나눈 뒤 100을 곱합니다. 답변 10개 중 4개에 브랜드가 등장했다면 언급률은 40%입니다. 한 답변에서 여러 번 언급돼도 한 건으로 셉니다.</p>
+<h3>경쟁사보다 먼저 나왔다는 건 어떤 뜻인가요?</h3>
+<p>두 브랜드가 함께 나온 답변에서 첫 표기 위치를 비교합니다. 먼저 언급됐어도 비판하거나 제외했을 수 있습니다. 원문에서 추천 이유를 따로 확인하세요. 브랜드명은 대소문자를 구분하지 않는 부분 일치 방식입니다. 동명이인이나 짧은 이름은 판정 내역을 확인하세요.</p>
+<h3>시간에 따른 변화를 비교하려면</h3>
+<p>질문, 모델, 언어, 웹 검색 설정을 같게 유지하세요. 질문마다 새 대화에서 받은 답변을 기록하고 두 시점의 전체 답변 수도 함께 비교하세요. 이 수치는 웹 검색 순위와 별개입니다.</p>
+<a href="./citations/">AI 인용률 계산기</a>
+</section>
+</main>
+<footer>SEARVO Lab　·　공개 연구 도구 <a href="https://github.com/YOOJEYEONG/searvo-lab">소스 코드</a></footer>
+</body>
+</html>

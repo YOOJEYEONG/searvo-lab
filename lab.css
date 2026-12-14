@@ -1,0 +1,59 @@
+*{box-sizing:border-box}
+body{margin:0;color:#080f1f;background:#f6f8fc;font:16px/1.65 Geist,Pretendard,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+body,button,input,textarea{-webkit-font-smoothing:antialiased}
+main,nav,footer{width:min(1080px,92%);margin:auto}
+header{background:white;border-bottom:1px solid #e2e8f2}
+a{color:#2158c6;font-weight:600;text-underline-offset:4px}
+nav,.logo,.line,footer{display:flex;align-items:center;gap:16px}
+nav{min-height:74px;gap:28px}
+nav a{color:#59687d;font-size:15px;text-decoration:none;white-space:nowrap}
+nav a:hover,nav a[aria-current]{color:#2257c0}
+.logo{margin-right:auto;font-size:23px;letter-spacing:-.05em;gap:7px;font-weight:780;color:#080f1f}
+.logo span{color:#356de7;font-weight:550}
+.intro{margin:54px auto 31px}
+.kicker{font:700 13px Geist,sans-serif;color:#305fc5;letter-spacing:.14em}
+h1,h2,h3,p,dl,dt,dd{margin:0}
+h1{font-size:clamp(30px,4vw,46px);letter-spacing:-.055em;line-height:1.25;margin:10px 0 14px}
+h2{font-size:21px;letter-spacing:-.035em}
+h3{font-size:18px;margin:24px 0 4px}
+p{color:#52637a}
+.intro p{font-size:18px;letter-spacing:-.016em}
+.work,.fields,dl{display:grid;gap:20px;grid-template-columns:minmax(0,1.55fr) minmax(340px,1fr)}
+.editor,aside,details{border-radius:20px;padding:30px;background:white;border:1px solid #e1e7f1}
+.line,footer{justify-content:space-between}
+button,input,textarea{font:inherit;color:inherit;border-radius:10px;border:1px solid #ccd6e7;background:white}
+button{cursor:pointer;font-size:14px;color:#3d516d;padding:6px 11px;font-weight:600;transition:background .18s}
+button+button{margin-left:6px}
+button:hover{background:#f1f5ff}
+.fields{grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:14px;margin:22px 0 15px}
+label{font-size:15px;font-weight:600;display:block}
+small,.hint,.privacy,footer{font-size:14px;color:#60718a;font-weight:400}
+input,textarea{width:100%;padding:11px 13px;display:block;margin-top:6px;font-size:16px;font-weight:400}
+textarea{resize:vertical;min-height:146px}
+::placeholder{color:#76849b}
+:focus-visible{outline:3px solid #82afff;outline-offset:2px}
+.hint{margin-top:7px}
+.hint:empty{display:none}
+#warning{color:#a22c16}
+.primary{background:#285fd5;border:0;color:white;font-size:16px;font-weight:650;width:100%;margin-top:21px;padding:13px}
+.primary:hover{background:#1547b1}
+aside{background:#080f1f;border-color:#080f1f;color:white;display:flex;flex-direction:column;justify-content:space-between}
+#status{font-size:14px;color:#a4c5ff}
+.ring{width:208px;max-width:90%;margin:18px auto;position:relative;aspect-ratio:1;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.ring svg{position:absolute;inset:0;transform:rotate(-90deg)}
+circle{stroke:#1f304e;stroke-width:7;fill:none}
+#arc{stroke:#82afff;transition:stroke-dasharray .35s ease}
+.ring strong{font:650 37px Geist;letter-spacing:-.045em}
+.ring span{font-size:14px;color:#b6c6df}
+dl{grid-template-columns:1fr auto;gap:9px 8px;border-top:1px solid #26354e;padding-top:18px;font-size:15px}
+dt{color:#bdcde6}dd{font-weight:650;text-align:right}
+.privacy{margin:16px 0}
+details{margin-top:22px}summary{cursor:pointer;font-weight:650}
+ol{padding-left:20px;max-height:500px;overflow:auto}li{padding:10px 0}li p{white-space:pre-wrap;font-size:15px}
+.guide{margin:40px 0 55px;max-width:810px}.guide h2{font-size:25px;margin-bottom:10px}
+.guide a{display:inline-block;margin-top:23px}
+footer{padding:24px 0 32px;border-top:1px solid #dce3ef}
+@media(max-width:860px){.work{grid-template-columns:1fr}.intro{margin:34px 0 24px}.editor,aside,details{padding:21px}.ring{width:180px}.intro p{font-size:16px}}
+@media(max-width:535px){nav{gap:12px;min-height:64px}.logo{font-size:18px;gap:4px}.logo img{width:24px}nav a{font-size:14px}.line{gap:6px;flex-wrap:wrap}.line h2{font-size:18px}button{padding:6px 8px}.editor,aside{padding:17px}.fields{margin-top:14px}.guide h2{font-size:22px}}
+@media(max-width:390px){.logo span{display:none}nav{gap:9px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
